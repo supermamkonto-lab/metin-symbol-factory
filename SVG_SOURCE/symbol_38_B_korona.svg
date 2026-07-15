@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect width="1024" height="1024" fill="#000000"/>
+  <g>
+    <path d="M 300 650 L 350 350 L 450 400 L 512 250 L 574 400 L 674 350 L 724 650" fill="none" stroke="gold" stroke-width="10"/>
+                       <line x1="300" y1="650" x2="724" y2="650" stroke="gold" stroke-width="12"/>
+                       <circle cx="350" cy="350" r="25" fill="gold"/>
+                       <circle cx="512" cy="250" r="30" fill="gold"/>
+                       <circle cx="674" cy="350" r="25" fill="gold"/>
+  </g>
+</svg>

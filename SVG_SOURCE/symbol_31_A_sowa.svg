@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect width="1024" height="1024" fill="#000000"/>
+  <g>
+    <circle cx="512" cy="512" r="180" fill="none" stroke="gold" stroke-width="8"/>
+                     <circle cx="450" cy="450" r="50" fill="none" stroke="gold" stroke-width="8"/>
+                     <circle cx="574" cy="450" r="50" fill="none" stroke="gold" stroke-width="8"/>
+                     <circle cx="450" cy="450" r="20" fill="gold"/>
+                     <circle cx="574" cy="450" r="20" fill="gold"/>
+                     <path d="M 450 600 L 512 700 L 574 600" fill="none" stroke="gold" stroke-width="8"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect width="1024" height="1024" fill="#000000"/>
+  <g>
+    <circle cx="512" cy="512" r="250" fill="none" stroke="gold" stroke-width="8"/>
+                       <path d="M 512 262 L 512 762" stroke="gold" stroke-width="8"/>
+                       <path d="M 262 512 L 762 512" stroke="gold" stroke-width="8"/>
+                       <polygon points="512,262 490,320 534,320" fill="gold"/>
+                       <circle cx="512" cy="512" r="40" fill="none" stroke="gold" stroke-width="6"/>
+  </g>
+</svg>

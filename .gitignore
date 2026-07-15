@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+PNG_*/
+TGA_*/
+*.zip
+output/

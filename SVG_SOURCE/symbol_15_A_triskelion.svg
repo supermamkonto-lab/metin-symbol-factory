@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect width="1024" height="1024" fill="#000000"/>
+  <g>
+    <path d="M 512 512 L 512 200 Q 612 250 650 350" fill="none" stroke="gold" stroke-width="10"/>
+                           <path d="M 512 512 L 650 650 Q 620 700 500 700" fill="none" stroke="gold" stroke-width="10"/>
+                           <path d="M 512 512 L 350 650 Q 280 550 350 350" fill="none" stroke="gold" stroke-width="10"/>
+  </g>
+</svg>

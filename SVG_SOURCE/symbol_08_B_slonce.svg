@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect width="1024" height="1024" fill="#000000"/>
+  <g>
+    <circle cx="512" cy="512" r="180" fill="none" stroke="gold" stroke-width="10"/>
+                       <circle cx="512" cy="200" r="40" fill="gold"/>
+                       <circle cx="712" cy="312" r="40" fill="gold"/>
+                       <circle cx="800" cy="512" r="40" fill="gold"/>
+                       <circle cx="712" cy="712" r="40" fill="gold"/>
+                       <circle cx="512" cy="800" r="40" fill="gold"/>
+                       <circle cx="312" cy="712" r="40" fill="gold"/>
+                       <circle cx="224" cy="512" r="40" fill="gold"/>
+                       <circle cx="312" cy="312" r="40" fill="gold"/>
+  </g>
+</svg>
